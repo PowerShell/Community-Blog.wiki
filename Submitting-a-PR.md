@@ -13,13 +13,19 @@
    - Be sure to include the YAML frontmatter in your file.
 
 1. Push your working branch to your fork in GitHub.
-1. Create a PR to merge the working branch of your fork into the `main` branch of the **PowerShell/Community-Blog** repository.
+1. Create a PR to merge the working branch of your fork into the `main` branch of the
+   **PowerShell/Community-Blog** repository.
 1. Fill out the PR template and click submit.
 
-   - Include specific instructions in the template if you want the post to be published at a specific date and time.
+   - Include specific instructions in the template if you want the post to be published at a
+     specific date and time.
 
 ## After submitting your PR
 
-Your PR will be reviewed by the Blog staff. They may have editorial suggestions. Please fix issues and accept the editorial changes.
+Your PR will be reviewed by the Blog staff. They may have editorial suggestions. Please fix issues
+and accept the editorial changes.
 
-Once your PR has been reviewed and approved, it will be merged. Once merged the post is automatically copied to WordPress where the WP admins will preview the rendering. They may have to make minor changes to fix issues created by the translation to WordPress. If the Preview is good, the post will be published. 
+Once your PR has been reviewed and approved, it will be merged. Once merged the post is
+automatically copied to WordPress where the WP admins will preview the rendering. They may have to
+make minor changes to fix issues created by the translation to WordPress. If the Preview is good,
+the post will be published.
