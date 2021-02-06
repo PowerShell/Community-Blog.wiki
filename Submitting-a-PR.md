@@ -1,3 +1,25 @@
-# Submitting a PR
+# Submitting a PR using the GitHub workflow
 
-TBD
+1. Create your a new MD file for your post
+
+   - Always create a working branch in your local repo before starting a new article.
+   - Create the new post in the folder for the current month (E.g. `2021-02` for February of 2021).
+   - All images you want to include go in the `media` folder of the current month.
+     - If the media folder does not exist, create it.
+     - Create a folder that matches the name of you post's MD file in the `media` folder.
+
+1. Write your content in markdown.
+
+   - Be sure to include the YAML frontmatter in your file.
+
+1. Push your working branch to your fork in GitHub.
+1. Create a PR to merge the working branch of your fork into the `main` branch of the **PowerShell/Community-Blog** repository.
+1. Fill out the PR template and click submit.
+
+   - Include specific instructions in the template if you want the post to be published at a specific date and time.
+
+## After submitting your PR
+
+Your PR will be reviewed by the Blog staff. They may have editorial suggestions. Please fix issues and accept the editorial changes.
+
+Once your PR has been reviewed and approved, it will be merged. Once merged the post is automatically copied to WordPress where the WP admins will preview the rendering. They may have to make minor changes to fix issues created by the translation to WordPress. If the Preview is good, the post will be published. 
