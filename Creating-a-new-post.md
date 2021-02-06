@@ -1,6 +1,6 @@
 # Creating a new post
 
-1. Create a new `.md` file in **Posts** directory, follow existing posts for naming convention
+1. Create a new `.md` file in **Posts/YYYY-MM** directory. Follow existing posts for [naming convention][].
 1. Write the blog post!
    - Use [GitHub flavored markdown](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet).
    - The blog post **MUST** have this header:
@@ -42,3 +42,6 @@
 Go through the normal review process by submitting a Pull Request. Once the PR is merged, a draft
 post is automatically created on the blog. The WP admins will review the draft in WordPress to ensure
 the conversion from markdown to HTML worked correctly before publishing the post.
+
+<!-- Link references -->
+[naming convention]: tbd
