@@ -16,8 +16,8 @@
      ---
      ```
 
-   - `categories` and `tags` are comma-separated lists. `categories` need to be pre-existing. You can
-     add more `categories` and `tags` in the blog dashboard.
+   - `categories` and `tags` are comma-separated lists. `categories` need to be pre-existing. You
+     can add more `categories` and `tags` in the blog dashboard.
    - `featured_image` is optional. It will replace the blue PS icon next to the blog post with your
      selected image.
 
@@ -40,8 +40,8 @@
 ## Publishing draft to blog
 
 Go through the normal review process by submitting a Pull Request. Once the PR is merged, a draft
-post is automatically created on the blog. The WP admins will review the draft in WordPress to ensure
-the conversion from markdown to HTML worked correctly before publishing the post.
+post is automatically created on the blog. The WP admins will review the draft in WordPress to
+ensure the conversion from markdown to HTML worked correctly before publishing the post.
 
 <!-- Link references -->
 [naming convention]: tbd
