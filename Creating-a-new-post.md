@@ -1,5 +1,7 @@
 # Creating a new post
 
+1. Always create a _working branch_ in your local repo before starting a new article. Avoid working
+   in the `main` branch.
 1. Create a new `.md` file in `Posts/YYYY/MM` directory. For example, posts scheduled to be
    published in February of 2021 go in the `Posts/2021/02` folder. Create the monthly folder if it
    does not exist yet.
