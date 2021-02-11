@@ -2,8 +2,8 @@
 
 1. Create your a new MD file for your post
 
-   - Always create a working branch in your local repo before starting a new article. Avoid working
-     in the `main` branch.
+   - Always create a _working branch_ in your local repo before starting a new article. Avoid
+     working in the `main` branch.
    - Create the new post in the folder for the current month (E.g. `Posts/2021/02` for February of
      2021).
    - All images you want to include go in the `media` folder of the current month.
@@ -13,9 +13,11 @@
 1. Write your content in markdown.
 
    - Be sure to include the YAML frontmatter in your file.
+   - Follow the guidance in our
+     [PowerShell Style Guide](https://docs.microsoft.com/powershell/scripting/community/contributing/powershell-style-guide).
 
-1. Push your working branch to your fork in GitHub.
-1. Create a PR to merge the working branch of your fork into the `main` branch of the
+1. Push your _working branch_ to your fork in GitHub.
+1. Create a PR to merge the _working branch_ of your fork into the `main` branch of the
    **PowerShell/Community-Blog** repository.
 1. Fill out the PR template and click submit.
 
