@@ -1,6 +1,10 @@
 # Creating a new post
 
-1. Create a new `.md` file in **Posts/YYYY-MM** directory. Follow existing posts for [naming convention][].
+1. Create a new `.md` file in **Posts/YYYY/MM** directory. For example, posts scheduled to be
+   published in February of 2021 go in the **Posts/2021/02** folder. Create the monthly folder if it
+   does not exist yet.
+   - Do not use spaces or special characters in filenames.
+   - Separate words in the filename with hyphens.
 1. Write the blog post!
    - Use [GitHub flavored markdown](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet).
    - The blog post **MUST** have this header:
@@ -39,9 +43,8 @@
 
 ## Publishing draft to blog
 
-Go through the normal review process by submitting a Pull Request. Once the PR is merged, a draft
-post is automatically created on the blog. The WP admins will review the draft in WordPress to
-ensure the conversion from markdown to HTML worked correctly before publishing the post.
-
-<!-- Link references -->
-[naming convention]: tbd
+After submitting your Pull Request, the blog admins will review the post. The may suggest editorial
+changes to improve grammar and readability. They may also require specific changes before we can
+publish. Once the pull request is merged, the post is automatically copied to WordPress as a draft.
+From there, the Blog admins will verify that the post renders correctly, make any formatting changes
+required, and publish the post.

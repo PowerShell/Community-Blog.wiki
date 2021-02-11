@@ -2,11 +2,13 @@
 
 1. Create your a new MD file for your post
 
-   - Always create a working branch in your local repo before starting a new article.
-   - Create the new post in the folder for the current month (E.g. `2021-02` for February of 2021).
+   - Always create a working branch in your local repo before starting a new article. Avoid working
+     in the `main` branch.
+   - Create the new post in the folder for the current month (E.g. `Posts/2021/02` for February of
+     2021).
    - All images you want to include go in the `media` folder of the current month.
      - If the media folder does not exist, create it.
-     - Create a folder that matches the name of you post's MD file in the `media` folder.
+     - Create a subfolder that matches the name of you post's MD file in the `media` folder.
 
 1. Write your content in markdown.
 
