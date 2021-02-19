@@ -7,11 +7,6 @@ Then you use pull requests to merge changes into the read-only central shared re
 
 ![GitHub Triangle](./media/B-Overview-of-GitHub-Workflow/git-and-github-initial-setup.png)
 
-If you're new to GitHub, watch the following video for a conceptual overview of the forking and
-cloning process:
-
-<iframe src="https://channel9.msdn.com/Blogs/CoolMoose/Git-Repository-Setup/player" width="960" height="540" allowFullScreen frameBorder="0" title="Git Repository Setup - Microsoft Channel 9 Video"></iframe>
-
 ## Fork the repository
 
 Create a fork of the **PowerShell/Community-Blog** repository into your own GitHub account using
