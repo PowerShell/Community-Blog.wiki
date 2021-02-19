@@ -8,7 +8,7 @@
    - Do not use spaces or special characters in filenames.
    - Separate words in the filename with hyphens.
 1. Write the blog post!
-   - Use [GitHub flavored markdown](https://github.com/PowerShell/Community-Blog/wiki/Markdown-cheatsheet).
+   - Use [GitHub flavored markdown](./Markdown-cheatsheet).
    - The blog post **MUST** have this header:
 
      ```yaml

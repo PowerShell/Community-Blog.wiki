@@ -15,6 +15,8 @@
    - Be sure to include the YAML frontmatter in your file.
    - Follow the guidance in our
      [PowerShell Style Guide](https://docs.microsoft.com/powershell/scripting/community/contributing/powershell-style-guide).
+   - You do not need to repeat the title as an H1 header. The first header in your post should be
+     H2. This header DOES NOT need to be the first lin of you post after the frontmatter.
 
 1. Push your _working branch_ to your fork in GitHub.
 1. Create a PR to merge the _working branch_ of your fork into the `main` branch of the
@@ -25,6 +27,13 @@
      specific date and time.
 
 ## After submitting your PR
+
+### Contributor License Agreement
+
+If you are contributing for the first time, you will be asked to complete a short Contribution
+License Agreement (CLA). After the CLA step is cleared, your pull request is processed.
+
+### PR Review process
 
 Your PR will be reviewed by the Blog staff. They may have editorial suggestions. Please fix issues
 and accept the editorial changes.
