@@ -10,7 +10,7 @@ Then you use pull requests to merge changes into the read-only central shared re
 If you're new to GitHub, watch the following video for a conceptual overview of the forking and
 cloning process:
 
->[!VIDEO https://channel9.msdn.com/Blogs/CoolMoose/Git-Repository-Setup/player]
+>![https://channel9.msdn.com/Blogs/CoolMoose/Git-Repository-Setup/player]
 
 ## Fork the repository
 
