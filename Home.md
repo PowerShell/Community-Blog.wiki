@@ -26,4 +26,4 @@ and the
 
 There are a few minor differences in the markdown used by docs.microsoft.com and our WordPress
 blogging platform. Those differences are described in the
-[Markdown Cheatsheet](./Markdown-cheatsheet.md) in this Wiki.
+[Markdown Cheatsheet](./A-Markdown-cheatsheet.md) in this Wiki.
