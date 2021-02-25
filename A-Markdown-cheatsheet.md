@@ -74,7 +74,6 @@ While Markdown supports other formats for headers, please use only ATX Style hea
       the leading spaces. The first character of the paragraph should line up with the first
       character of the list item.
 
-
 ### Code blocks
 
 Code blocks can be added using the triple-backtick ` ``` ` block style. See example below.
@@ -89,16 +88,30 @@ Invoke-RestMethod
 Invoke-RestMethod
 ```
 
+If you are mixing code with output, use the `powershell-console` language label for the code block.
+For example:
+
+~~~markdown
+```powershell-console
+PS C:\> # Get the current date
+PS C:\> Get-Date
+08 January 2021 11:24:46
+
+# Store the date in a variable
+$Now = Get-Date
+$Now
+08 January 2021 11:24:47
+```
+~~~
 
 ### Code within text
 Code within a paragraph can be added using single-backticks. See example below.
 
-~~~markdown
+```markdown
 This is a sentence with `code example` in between.
-~~~
+```
 
 This is a sentence with `code example` in between.
-
 
 ### Images
 
