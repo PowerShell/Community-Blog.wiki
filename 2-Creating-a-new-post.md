@@ -5,8 +5,10 @@
 1. Create a new `.md` file in `Posts/YYYY/MM` directory. For example, posts scheduled to be
    published in February of 2021 go in the `Posts/2021/02` folder. Create the monthly folder if it
    does not exist yet.
-   - Do not use spaces or special characters in filenames.
-   - Separate words in the filename with hyphens.
+   - Filenames should only use the following characters: A-Z (upper and lower), 0-9, and hyphen (`-`)
+   - Do not use spaces or special characters in filenames
+   - Separate words in the filename with hyphens
+   - The filename must include the `.md` file extension
 1. Write the blog post!
    - Use [GitHub flavored markdown](./A-Markdown-cheatsheet.md).
    - The blog post **MUST** have this header:
