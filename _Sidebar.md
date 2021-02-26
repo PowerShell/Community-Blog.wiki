@@ -13,4 +13,4 @@
 
 ## Operations Guide
 
-- [Reviewer's Guide](https://github.com/PowerShell/Community-Blog/wiki/Reviewers-Guide)
+- [Reviewer's Guide](https://github.com/PowerShell/Community-Blog/wiki/operations/Reviewers-Guide)
