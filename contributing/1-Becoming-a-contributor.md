@@ -9,7 +9,7 @@ create an account.
 1. Click the Login button in the top-right corner of the page.
 1. Login using one of the three options
 
-   ![blog login](./media/1-Becoming-a-contributor/blog-login.png)
+   ![blog login](./contributing/media/1-Becoming-a-contributor/blog-login.png)
 
 1. Fill in the following information in your profile:
    - First and Last name
