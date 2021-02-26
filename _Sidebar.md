@@ -1,6 +1,6 @@
 ## PowerShell Community Blog docs
 
-[Home](Home.md)
+[Home](https://github.com/PowerShell/Community-Blog/wiki/Home)
 
 ## Contributor Guide
 
