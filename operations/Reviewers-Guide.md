@@ -3,6 +3,28 @@
 This is a summary of rules to apply when writing new or updating existing articles. See other
 articles in the Contributor's Guide for detailed explanations and examples of these rules.
 
+## PR Quality
+
+- Submitted from a working branch
+- PR contains only one post
+- The post is in the correct folder with a correctly structured filename
+  `Posts/yyyy/mm/simple-title-of-post.md`
+
+## User profile
+
+- The submitter has a valid WordPress profile with appropriate personal information
+  - Full name
+  - Any links included are valid and appropriate
+  - The picture is appropriate (avatars are OK - prefer actual photo)
+- The submitter has been changed to the **Author** role in WordPress
+
+## Content quality
+
+- Reasonable grammar and spelling
+- Correct spelling and usage of brands (eg. "PowerShell" not "Powershell")
+- Content is designed to teach or inform not market or sell
+- Submitter has proper rights to the content they are submitting
+
 ## Metadata
 
 All blog posts must include the YAML frontmatter:
