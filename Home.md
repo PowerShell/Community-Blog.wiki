@@ -10,7 +10,7 @@ information, see the [Code of Conduct FAQ](https://opensource.microsoft.com/code
 Making contributions to the blog is very similar to making contributions to docs.microsoft.com. To
 get started, you the following things:
 
-1. A WordPress account (see [Becoming a contributor](https://github.com/PowerShell/Community-Blog/wiki/Becoming-a-contributor))
+1. A WordPress account (see [Becoming a contributor](https://github.com/PowerShell/Community-Blog/wiki/contributing/1-Becoming-a-contributor.md))
 1. A GitHub account
 1. Familiarity with Markdown and VS Code
 1. Familiarity with the GitHub workflow
