@@ -11,8 +11,9 @@
 ### Appendices
 
 - [A - Markdown cheatsheet](https://github.com/PowerShell/Community-Blog/wiki/Markdown-cheatsheet)
-- [B - Overview of GitHub Workflow](https://github.com/PowerShell/Community-Blog/wiki/Overview-of-GitHub-Workflow)
-- [C - Ideas for Posts](https://github.com/PowerShell/Community-Blog/wiki/Ideas-for-Posts)
+- [B - Setup GitHub for local workflow](https://github.com/PowerShell/Community-Blog/wiki/Setup-GitHub-for-Local-Workflow)
+- [C - GitHub workflow for a new post](https://github.com/PowerShell/Community-Blog/wiki/GitHub-workflow-for-new-post)
+- [D - Ideas for Posts](https://github.com/PowerShell/Community-Blog/wiki/Ideas-for-Posts)
 
 ## Operations Guide
 
