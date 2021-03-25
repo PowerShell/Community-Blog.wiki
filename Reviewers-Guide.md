@@ -1,5 +1,3 @@
-# Reviewer's Guide
-
 This is a summary of rules to apply when writing new or updating existing articles. See other
 articles in the Contributor's Guide for detailed explanations and examples of these rules.
 

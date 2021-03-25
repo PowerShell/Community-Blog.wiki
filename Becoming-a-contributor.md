@@ -1,5 +1,3 @@
-# Becoming a contributor
-
 ## Prerequisites
 
 Before your post can be published, you need to have a WordPress account. Use the following steps to

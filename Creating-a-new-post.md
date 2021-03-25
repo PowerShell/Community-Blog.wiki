@@ -1,5 +1,3 @@
-# Creating a new post
-
 1. Always create a _working branch_ in your local repo before starting a new article. Avoid working
    in the `main` branch.
 1. Create a new `.md` file in `Posts/YYYY/MM` directory. For example, posts scheduled to be

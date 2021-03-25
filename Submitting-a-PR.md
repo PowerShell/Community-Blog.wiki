@@ -1,5 +1,3 @@
-# Submitting a PR using the GitHub workflow
-
 1. Create your a new MD file for your post
 
    - Always create a _working branch_ in your local repo before starting a new article. Avoid

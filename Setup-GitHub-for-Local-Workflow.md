@@ -1,11 +1,9 @@
-# Setup GitHub for local workflow
-
 To contribute to the blog, you can make and edit Markdown files locally by cloning the corresponding
 **PowerShell/Community-Blog** repository. Microsoft requires you to fork the repository into your
 own GitHub account so that you have read/write permissions there to store your proposed changes.
 Then you use pull requests to merge changes into the read-only central shared repository.
 
-![GitHub Triangle](./media/Overview-of-GitHub-Workflow/git-and-github-initial-setup.png)
+![GitHub Triangle](./media/Setup-GitHub-for-Local-Workflow/git-and-github-initial-setup.png)
 
 ## Fork the repository
 
@@ -20,7 +18,7 @@ which you have write access. A GitHub *fork* serves that purpose.
 1. Go to [https://github.com/PowerShell/Community-Blog](https://github.com/PowerShell/Community-Blog)
    and click the **Fork** button on the upper right.
 
-   ![GitHub profile example](./media/Overview-of-GitHub-Workflow/fork.png)
+   ![GitHub profile example](./media/Setup-GitHub-for-Local-Workflow/fork.png)
 
 2. If you are prompted, select your GitHub account tile as the destination where the fork should be
    created. This prompt creates a copy of the repository within your GitHub account, known as a
@@ -64,7 +62,7 @@ connections and remotes with GitHub.
     > You can get your fork's GitHub URL for the clone command from the **Clone or download** button
     > in the GitHub UI:
     >
-    > ![Clone or download](./media/Overview-of-GitHub-Workflow/clone-or-download.png)
+    > ![Clone or download](./media/Setup-GitHub-for-Local-Workflow/clone-or-download.png)
 
     Be sure to specify the path to *your fork* during the cloning process, not the main repository
     from which you created the fork. Otherwise, you cannot contribute changes. Your fork is
@@ -83,11 +81,11 @@ connections and remotes with GitHub.
 
 2. When you're prompted, enter your GitHub credentials.
 
-    ![GitHub Login](./media/Overview-of-GitHub-Workflow/github-login.png)
+    ![GitHub Login](./media/Setup-GitHub-for-Local-Workflow/github-login.png)
 
 3. When you're prompted, enter your two-factor authentication code.
 
-    ![GitHub two-factor authentication](./media/Overview-of-GitHub-Workflow/github-2fa.png)
+    ![GitHub two-factor authentication](./media/Setup-GitHub-for-Local-Workflow/github-2fa.png)
 
     > [!Note]
     > Your credentials will be saved and used to authenticate future GitHub requests. You only need

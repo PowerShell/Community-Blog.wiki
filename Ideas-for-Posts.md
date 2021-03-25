@@ -1,5 +1,3 @@
-# Ideas for Posts
-
 ## Share your experiences
 
 Ideas for posts can come from anywhere, but the best posts come from your own experience. Think
