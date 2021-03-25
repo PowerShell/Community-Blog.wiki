@@ -7,7 +7,7 @@ The numbered steps (in black) are described in the table below.
 
 | Steps| Description of steps         | Git command / GitHub actions                                                                                                                                       |
 |------|------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 0    | Checkout the main branch     | git checkout main                                                                                                                                                  |
+| 0    | Checkout the main branch     | `git checkout main`                                                                                                                                                  |
 | 1    | Sync the main branch         | `git pull upstream main`<br>`git push origin main` |
 | 2    | Create a new working branch  | git checkout -b new-post-name                                                                                                                                      |
 | 3    | Create new content           | Use VS Code to create new blog post                                                                                                                                |
