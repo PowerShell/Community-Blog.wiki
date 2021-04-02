@@ -11,9 +11,9 @@ Create a fork of the **PowerShell/Community-Blog** repository into your own GitH
 the GitHub website.
 
 A personal fork is required since the main repositories provide read-only access. To make changes,
-you must submit a [pull request](git-github-fundamentals.md#pull-requests) from your fork into the
-main repository. To facilitate this process, you first need your own copy of the repository, in
-which you have write access. A GitHub *fork* serves that purpose.
+you must submit a [pull request](https://docs.microsoft.com/contribute/git-github-fundamentals) from
+your fork into the main repository. To facilitate this process, you first need your own copy of the
+repository, in which you have write access. A GitHub *fork* serves that purpose.
 
 1. Go to [https://github.com/PowerShell/Community-Blog](https://github.com/PowerShell/Community-Blog)
    and click the **Fork** button on the upper right.

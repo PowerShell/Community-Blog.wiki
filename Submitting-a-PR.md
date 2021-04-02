@@ -12,7 +12,7 @@
 
    - Be sure to include the YAML frontmatter in your file.
    - Follow the guidance in our
-     [PowerShell Style Guide](https://docs.microsoft.com/powershell/scripting/community/contributing/powershell-style-guide).
+     [Reviewer's Guide](https://github.com/PowerShell/Community-Blog/wiki/Reviewers-Guide).
    - You do not need to repeat the title as an H1 header. The first header in your post should be
      H2. This header DOES NOT need to be the first lin of you post after the frontmatter.
 
