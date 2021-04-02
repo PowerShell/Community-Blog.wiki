@@ -8,7 +8,7 @@
    - Separate words in the filename with hyphens
    - The filename must include the `.md` file extension
 1. Write the blog post!
-   - Use [GitHub flavored markdown](./A-Markdown-cheatsheet.md).
+   - Use [GitHub flavored markdown](./Markdown-cheatsheet.md).
    - The blog post **MUST** have this header:
 
      ```yaml
@@ -16,8 +16,8 @@
      post_title: <Title of the blog post>
      username: <Author username as seen in wordpress, not github ID>
      categories: PowerShell
-     tags: PowerShell
-     featured_image: <Image url>
+     tags: <relevant keyword for your topic>
+     featured_image: <optional Image url>
      summary: <Summary of the post>
      ---
      ```
@@ -31,7 +31,7 @@
 
      ~~~markdown
      ```powershell
-     Get-Help # this would be highlighted with PowerShell syntax
+     Get-Alias dir # this will be highlighted with PowerShell syntax
      ```
      ~~~
 
@@ -39,9 +39,15 @@
 
      ~~~markdown
      ```powershell-console
-     C:>_ # this would be highlighted with royal blue background and white foreground.
+     CommandType     Name                                               Version    Source
+     -----------     ----                                               -------    ------
+     Alias           dir -> Get-ChildItem
      ```
      ~~~
+
+1. Read and following the rules in the [Reviewers Guide](./Reviewers-Guide.md). Edit your post based
+   on these rules before submitting the PR. This will save the reviewers a lot of time and your post
+   can be approved more quickly.
 
 ## Publishing draft to blog
 
